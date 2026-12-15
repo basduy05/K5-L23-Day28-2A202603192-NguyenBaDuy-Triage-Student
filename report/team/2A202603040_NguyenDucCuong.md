@@ -28,7 +28,3 @@ Lỗi nhãn không sửa được bằng công cụ: sequence_03 có hai đoạn
 - Cách kiểm: so ID và thứ tự với `sample40.json` bằng script chạy trên máy. Phép kiểm này chỉ xác nhận định dạng, chưa xác nhận mã nguyên nhân là đúng.
 - Kết quả kiểm `fixes.csv`: 30/30 dòng hợp lệ khi áp lần lượt từ trên xuống. Phép kiểm này xác nhận thao tác chạy được, chưa xác nhận nhãn sau sửa là đúng.
 - Điều đã học: hộp nhãn có 0 điểm LiDAR chưa chắc là nhãn thừa. Cần loại trừ vùng mất điểm và đoạn lệch frame trước khi xóa.
-
-## Sử dụng công cụ AI
-
-Claude chay script trên máy

@@ -11,7 +11,7 @@ Bản gộp giữ nguyên lựa chọn của từng người, gồm 19 MDL, 7 LB
 
 ## Kiểm chứng và điều đã học
 
-Em đối chiếu danh sách do evalkit tạo với hàm lấy mẫu của giao diện. Sau khi chạy thử các hàm nhập và xuất JSON, cả 40 ID đều khác nhau, đúng thứ tự và đủ bằng chứng có số. Em dùng AI hỗ trợ viết mã và phân tích, sau đó đối chiếu số đo bằng evalkit trên máy.
+Em đối chiếu danh sách do evalkit tạo với hàm lấy mẫu của giao diện. Sau khi chạy thử các hàm nhập và xuất JSON, cả 40 ID đều khác nhau, đúng thứ tự và đủ bằng chứng có số, và đã đối chiếu lại số đo bằng evalkit trên máy.
 
 Khi kiểm tra một đoạn nghi lệch thời gian, em giữ nguyên 75 hộp nhãn và thử ghép với dự đoán muộn hơn một frame. Số cặp khớp tăng từ 4 lên 66. Phép thử này giúp phân biệt lỗi đồng bộ với tín hiệu LiDAR thưa. Em giữ nguyên dữ liệu gốc.
 

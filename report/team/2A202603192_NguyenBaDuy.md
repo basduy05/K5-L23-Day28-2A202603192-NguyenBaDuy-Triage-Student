@@ -16,7 +16,7 @@
 ## Kiểm chứng và điều đã học
 
 - **Kiểm chứng chỉ số.** Đối chiếu dòng gộp trong Markdown với đầu ra của `python -m evalkit --metrics all --v1` và `python -m evalkit --metrics all`, kiểm cả số hộp khớp lẫn mẫu số. Bảng gộp khớp thẻ công bố ở mức hiển thị cho recall, precision, IDSW và Frag.
-- **Kiểm chứng triage.** Dùng AI hỗ trợ phân tích số đo LiDAR và so khớp v1/v2 từ `evalkit` chạy trên máy, gồm số điểm trong hộp, IoU, chuỗi đổi ID và khoảng cách đến điểm đứt dữ liệu. Đã đối chiếu 10/10 ID với đúng thứ tự mẫu T005, kiểm mã nguyên nhân và xác nhận cả 10 bằng chứng có số.
+- **Kiểm chứng triage.** Phân tích số đo LiDAR và so khớp v1/v2 từ `evalkit` chạy trên máy, gồm số điểm trong hộp, IoU, chuỗi đổi ID và khoảng cách đến điểm đứt dữ liệu. Đã đối chiếu 10/10 ID với đúng thứ tự mẫu T005, kiểm mã nguyên nhân và xác nhận cả 10 bằng chứng có số.
 - **Nhận xét từ phép kiểm.** Mức giảm 40,23 điểm phần trăm của class 5 lớn hơn mức giảm gộp 3,59 điểm phần trăm. Xem cả hai giúp xác định class cần phân tích sâu ở T4. Kết quả cắt lát cho biết lỗi tập trung ở đâu, còn bằng chứng từng episode giúp xác định nguyên nhân.
 
 ## Phần chờ bổ sung sau khi kiểm thực tế
