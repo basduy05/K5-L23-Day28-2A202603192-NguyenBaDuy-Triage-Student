@@ -1,11 +1,14 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- **Tên nhóm:** Nhóm T005
+- **Mã nhóm dùng cho evalkit và giao diện:** `T005`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Nguyễn Bá Duy | 2A202603192 | P1 · Trưởng đánh giá | Chạy `evalkit`, giữ `ket-qua/metrics_repro.md` và `ket-qua/slices.md`, recall có trọng số, T4 mục 01–10, kiểm chéo mục 11–15 |
+| Hoàng Nhật Anh | 2A202603183 | P2 · Trưởng phân loại | Lấy mẫu 40 episode (`ket-qua/sample40.json`), hợp nhất `ket-qua/triage.json`, T4 mục 11–20, kiểm chéo mục 21–25 |
+| Nguyễn Đức Cường | 2A202603040 | P3 · Trưởng sửa nhãn kiêm P5 Điều phối | Sửa nhãn LiDAR (`ket-qua/fixes.csv`), giữ `TEAM.md`, T4 mục 21–30, kiểm chéo mục 31–35, điều phối mốc nộp và tag |
+| Phạm Mạnh Hùng | 2A202603240 | P4 · Trưởng báo cáo | Viết `report/team/group_report.md`, `ket-qua/decision.md`, `ket-qua/present.pdf`, gom 4 báo cáo cá nhân, T4 mục 31–40, kiểm chéo mục 01–05 |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
